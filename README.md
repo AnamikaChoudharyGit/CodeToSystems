@@ -55,11 +55,3 @@ Daily updates tracking:
 ## Approach
 
 > Build → Break → Debug → Repeat
-
-***
-
-If this helps, feel free to fork and build your own journey.
-
-***
-
-If you want, I can make this even more **GitHub‑brandable** (slightly punchier / startup‑like tone).
